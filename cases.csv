@@ -1,0 +1,7 @@
+case,room_a,start_a,end_a,room_b,start_b,end_b,conflict
+adjacent,A101,540,630,A101,630,720,false
+partial,A101,540,630,A101,600,690,true
+contained,A101,540,660,A101,570,600,true
+different_rooms,A101,540,630,B202,540,630,false
+identical,A101,540,630,A101,540,630,true
+separated,A101,540,630,A101,660,750,false
